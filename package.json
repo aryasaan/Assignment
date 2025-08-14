@@ -1,0 +1,14 @@
+{
+  "name": "weekday-summarizer-js",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Summarize integer values by weekday from date-keyed dictionary, filling missing weekdays via linear interpolation (mean of prev/next).",
+  "main": "src/solution.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "license": "MIT"
+}
